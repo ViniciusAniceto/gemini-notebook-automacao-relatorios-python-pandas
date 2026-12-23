@@ -36,4 +36,4 @@ Em qualquer exemplo de conciliação, valor e vencimento iguais não bastam para
 
 ## Situação dos materiais
 
-O mapa mental e a apresentação foram gerados no notebook, mas ainda não foram adicionados a este repositório. Antes de incluir os materiais e as capturas das citações, é importante conferir a legibilidade e remover quaisquer dados pessoais ou confidenciais.
+A [apresentação revisada](apresentacao-automacao-python-pandas.pdf) está neste repositório. O mapa mental e as capturas das citações ainda não foram adicionados.
