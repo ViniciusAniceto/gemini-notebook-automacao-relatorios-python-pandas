@@ -1,39 +1,33 @@
 # Automação de relatórios em Excel com Python e pandas
 
-Este repositório registra uma atividade de estudo realizada com o Gemini Notebook sobre o uso de Python e pandas em rotinas administrativas.
+Este notebook tem como objetivo aprender a usar Python e pandas para transformar planilhas em relatórios úteis e automatizar tarefas em rotinas administrativas.
 
-## Objetivo
+## Notebook compartilhado
 
-Aprender a usar Python e pandas para transformar planilhas em relatórios úteis e automatizar tarefas em rotinas administrativas.
+[Acessar o notebook](https://notebook.google.com/notebook/21125381-3e17-4436-bbe4-1de0148b1617?authuser=1)
 
-## Notebook
+## Fontes utilizadas
 
-[Consultar o notebook compartilhado](https://notebook.google.com/notebook/21125381-3e17-4436-bbe4-1de0148b1617?authuser=1).
+1. [Documentação oficial do pandas: leitura e escrita de dados](https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html). Foi escolhida por ser a referência oficial da biblioteca e explicar funções de leitura, inspeção e exportação de dados.
+2. [Como Automatizar Planilhas do Excel usando Python e Pandas](https://www.youtube.com/watch?v=VZ1FZ9gxryU), do canal Programando Com Roger. Foi escolhido por apresentar uma demonstração prática de automação de planilhas, complementando a documentação oficial.
 
-## Fontes usadas
+## Diretriz do notebook
 
-1. [Documentação oficial do pandas: leitura e escrita de dados](https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html). Referência oficial para operações como `read_excel()` e `to_excel()`.
-2. [Vídeo sobre automação de planilhas](https://www.youtube.com/watch?v=VZ1FZ9gxryU). Demonstração prática; é importante conferir os detalhes e versões usados no vídeo.
+> Comporte-se como um tutor de automação de relatórios com Python e pandas. Explique para iniciantes, use exemplos de rotinas administrativas e baseie as respostas nas fontes adicionadas. Cite as fontes e avise quando elas não tiverem informação suficiente.
 
-## Como o notebook foi usado
+[Ver a diretriz e a resposta inicial](diretriz-notebook.jpg)
 
-O notebook foi orientado a atuar como tutor para iniciantes, usar exemplos administrativos, basear as respostas nas fontes, apresentar citações e sinalizar quando elas não fossem suficientes.
+## Pergunta e resposta
 
-Uma das perguntas exploradas foi como ler uma planilha Excel e salvar os dados em outro arquivo. A documentação apresenta `read_excel()` para leitura e `to_excel()` para exportação. As citações da resposta foram consultadas no notebook.
+**Pergunta:** Como posso ler uma planilha Excel e salvar os dados em outro arquivo usando pandas? Quais cuidados devo tomar com o arquivo original?
 
-Também foram gerados um mapa mental e uma apresentação de slides. O conteúdo gerado foi revisado e a apresentação refeita após a identificação de pontos que precisavam de ajustes.
+**Síntese da resposta:** o notebook apresentou a leitura de uma planilha com `pd.read_excel()`, a inspeção dos dados com `head()`, `tail()`, `dtypes` e `info()`, e a exportação com `to_excel()`. Também mostrou `sheet_name` para escolher a aba e `index=False` para não gravar o índice como coluna. Esses procedimentos podem ser consultados na [documentação do pandas](https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html).
 
-## Pontos de atenção na apresentação
+Para proteger o original, a resposta orientou salvar o resultado com outro nome e verificar os arquivos antes de gravar. A leitura e a exportação de dados podem não preservar formatações, fórmulas e gráficos da planilha original; o [vídeo](https://www.youtube.com/watch?v=VZ1FZ9gxryU) demonstra essa questão no exemplo apresentado.
 
-A apresentação revisada ainda contém limitações e deve ser lida com as seguintes ressalvas:
+[Ver a pergunta e a resposta com as citações: parte 1](pergunta-resposta-1.jpg) · [parte 2](pergunta-resposta-2.jpg)
 
-- **Capa:** os nomes das colunas do código não correspondem aos da planilha ilustrada. O trecho não deve ser executado sem adaptar os dados e verificar as colunas.
-- **Slide 4:** o registro na planilha de pagamentos está como “pendente”, o que não comprova que o pagamento tenha ocorrido. É preciso confirmar o pagamento antes de alterar o status.
-- **Slide 6:** usar `.loc` não garante “precisão absoluta”: a condição pode selecionar nenhuma, uma ou várias linhas. É necessário verificar os registros selecionados e a coluna antes da alteração.
-- **Slides 2 e 8:** as afirmações sobre perda de formatação, fórmulas e gráficos são generalizações. Na leitura e exportação de dados com pandas, esses elementos podem não ser preservados; isso depende do procedimento e das ferramentas utilizadas.
+## Materiais gerados
 
-Em qualquer exemplo de conciliação, valor e vencimento iguais não bastam para concluir que dois registros sejam do mesmo boleto. Identificadores precisam ser validados. Trabalhar com cópias e backups ajuda a proteger os dados; mesmo com outro nome, um arquivo de saída pode ser sobrescrito numa execução posterior.
-
-## Situação dos materiais
-
-A [apresentação revisada](apresentacao-automacao-python-pandas.pdf) está neste repositório. O mapa mental e as capturas das citações ainda não foram adicionados.
+- [Mapa mental](mapa-mental.jpg)
+- [Apresentação de slides](apresentacao-automacao-python-pandas.pdf)
