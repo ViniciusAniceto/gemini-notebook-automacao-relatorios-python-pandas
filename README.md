@@ -25,9 +25,11 @@ Este notebook tem como objetivo aprender a usar Python e pandas para transformar
 
 Para proteger o original, a resposta orientou salvar o resultado com outro nome e verificar os arquivos antes de gravar. A leitura e a exportação de dados podem não preservar formatações, fórmulas e gráficos da planilha original; o [vídeo](https://www.youtube.com/watch?v=VZ1FZ9gxryU) demonstra essa questão no exemplo apresentado.
 
-[Ver a pergunta e a resposta com as citações: parte 1](pergunta-resposta-1.jpg) · [parte 2](pergunta-resposta-2.jpg)
+[Ver a pergunta e a resposta: parte 1](pergunta-resposta-1.jpg) · [parte 2](pergunta-resposta-2.jpg)
+
+**Fonte consultada no notebook:** [documentação pandas sobre leitura de dados](citacao-pandas-leitura.jpg) · [leitura de planilhas Excel](citacao-pandas-excel.jpg).
 
 ## Materiais gerados
 
-- [Mapa mental](mapa-mental.jpg)
+- [Mapa mental completo](mapa-mental.jpg) · [leitura e exportação](mapa-leitura-exportacao.jpg) · [automação e processos](mapa-automacao-processos.jpg)
 - [Apresentação de slides](apresentacao-automacao-python-pandas.pdf)
