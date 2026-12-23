@@ -8,7 +8,7 @@ Aprender a usar Python e pandas para transformar planilhas em relatórios úteis
 
 ## Notebook
 
-[Consultar o notebook compartilhado](https://notebook.google.com/notebook/21125381-3e17-4436-bbe4-1de0148b1617?authuser=1). O acesso pode exigir uma conta Google. A configuração de compartilhamento foi informada como “qualquer pessoa com o link”, mas ainda precisa ser testada por outra conta.
+[Consultar o notebook compartilhado](https://notebook.google.com/notebook/21125381-3e17-4436-bbe4-1de0148b1617?authuser=1).
 
 ## Fontes usadas
 
